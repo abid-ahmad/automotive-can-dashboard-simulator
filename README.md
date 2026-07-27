@@ -1,7 +1,7 @@
 # Automotive CAN Dashboard Simulator
 
 > **Status:** 🚧 **Project in Progress**
-> The project is fully functional. I am currently adding final documentation, hardware photos, wiring diagrams, and a demonstration video.
+> The project is fully functional. I am currently working on final demonstration video.
 
 ---
 
